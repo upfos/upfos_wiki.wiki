@@ -1,3 +1,3 @@
 ## Integrations
 
-* [MCL](/Integration-with-MCL)
+* [MCL](/upfos/upfos_wiki/wiki/Integration-with-MCL)
